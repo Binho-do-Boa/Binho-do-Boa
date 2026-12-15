@@ -1,4 +1,4 @@
-- 👋 Olá, Sou Fábio Nascimento @Binho-do-Boa, sou Graduado em Redes de Computadores, MBA em Redes Distribuídas #IFMT e Ciências de Dados na #UFMT. 
+- 👋 Olá, Sou Fábio Nascimento, sou Graduado em Redes de Computadores, MBA em Redes Distribuídas #IFMT e Ciências de Dados na #UFMT. 
 - 👀 Atualmente estou trabalhando na área de Infra e Segurança da Infomação SAETI. 
 - 🌱 Estou interessado em aprender DEVOPS, uma área promissora que me chamou muito atenção.
 - 💞️ Estou sempre à procura de novos conhecimentos e desafios para evolução pessoal e profissional. 
